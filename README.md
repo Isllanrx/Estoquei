@@ -1,5 +1,7 @@
 # Estoquei - Full Stack Messaging Platform
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 Scalable full-stack messaging platform built with the MEAN stack (MongoDB, Express.js, Angular and Node.js), designed using layered architecture principles for maintainability, modularity and long-term scalability.
 
 The platform provides secure authentication, real-time messaging workflows and media sharing capabilities through a decoupled frontend/backend architecture.
@@ -290,4 +292,4 @@ Potential enhancements include:
 
 # License
 
-This project was developed for educational purposes and professional portfolio demonstration.
+This project is licensed under the [MITNC-1.0 License](LICENSE). Developed for educational purposes and professional portfolio demonstration.
